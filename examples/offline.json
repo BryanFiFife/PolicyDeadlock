@@ -1,0 +1,1 @@
+{"name":"offline-lockdown","flags":{"network":false},"sets":{"domains":{"require":["api.github.com"]}}}

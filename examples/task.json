@@ -1,0 +1,1 @@
+{"name":"task","sets":{"tools":{"require":["repo.write","shell.exec"]},"effects":{"require":["write"]}},"numbers":{"spend_gbp":{"min":0}},"exact":{"region":"uk"}}
